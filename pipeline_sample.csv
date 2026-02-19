@@ -1,0 +1,46 @@
+opp_id,office,segment,stage,stage_prob,opp_value,expected_award_date
+O2000,"Kansas City, MO",Education,Proposal,0.35,3139038.147309439,2026-07-04
+O2001,"Tulsa, OK",Education,Verbal,0.75,8825329.144058684,2026-04-30
+O2002,"Wichita, KS",Healthcare,Best & Final,0.55,9116234.374063082,2026-05-26
+O2003,"Wichita, KS",Industrial,Qualified,0.2,1399008.9699839563,2026-03-27
+O2004,"Wichita, KS",Education,Identified,0.1,5751719.016899612,2026-09-13
+O2005,"Kansas City, MO",Education,Best & Final,0.55,2606609.0380282598,2026-04-20
+O2006,"Wichita, KS",Education,Qualified,0.2,2428159.4554292066,2026-05-04
+O2007,"Kansas City, MO",Commercial,Verbal,0.75,5699980.297938796,2026-06-11
+O2008,"Kansas City, MO",Public Works,Identified,0.1,3650799.0632197633,2026-07-14
+O2009,"Wichita, KS",Industrial,Best & Final,0.55,9603710.259603985,2026-06-11
+O2010,"Wichita, KS",Commercial,Best & Final,0.55,10914357.473838167,2026-06-11
+O2011,"Tulsa, OK",Public Works,Qualified,0.2,9681967.112138297,2026-06-26
+O2012,"Kansas City, MO",Public Works,Qualified,0.2,3375862.7533045667,2026-08-19
+O2013,"Kansas City, MO",Commercial,Award Pending,0.9,3471079.125841148,2026-05-21
+O2014,"Tulsa, OK",Public Works,Qualified,0.2,3243058.113880242,2026-08-14
+O2015,"Kansas City, MO",Public Works,Proposal,0.35,1836697.6286607736,2026-08-05
+O2016,"Kansas City, MO",Commercial,Proposal,0.35,11339630.825218607,2026-09-08
+O2017,"Kansas City, MO",Industrial,Qualified,0.2,4974061.628345565,2026-08-30
+O2018,"Wichita, KS",Healthcare,Best & Final,0.55,2890101.3259140165,2026-08-07
+O2019,"Tulsa, OK",Healthcare,Best & Final,0.55,10198384.843471862,2026-04-22
+O2020,"Wichita, KS",Industrial,Qualified,0.2,4940544.806229038,2026-08-02
+O2021,"Wichita, KS",Industrial,Verbal,0.75,662622.5305385824,2026-07-26
+O2022,"Kansas City, MO",Industrial,Qualified,0.2,2152813.450433166,2026-04-30
+O2023,"Kansas City, MO",Industrial,Identified,0.1,7761191.499184998,2026-07-15
+O2024,"Wichita, KS",Industrial,Proposal,0.35,9449136.971517757,2026-04-23
+O2025,"Kansas City, MO",Public Works,Award Pending,0.9,2728479.064742377,2026-06-15
+O2026,"Kansas City, MO",Healthcare,Identified,0.1,11029398.17387717,2026-08-07
+O2027,"Kansas City, MO",Education,Qualified,0.2,10249216.160612931,2026-04-10
+O2028,"Kansas City, MO",Commercial,Proposal,0.35,10218473.860217702,2026-05-09
+O2029,"Wichita, KS",Public Works,Best & Final,0.55,2925018.4748907657,2026-08-07
+O2030,"Wichita, KS",Public Works,Identified,0.1,843797.866638178,2026-06-01
+O2031,"Kansas City, MO",Public Works,Qualified,0.2,10442226.588920357,2026-09-08
+O2032,"Wichita, KS",Public Works,Best & Final,0.55,3843152.6876781667,2026-03-06
+O2033,"Wichita, KS",Education,Qualified,0.2,7522267.478788929,2026-07-23
+O2034,"Wichita, KS",Industrial,Qualified,0.2,9179610.883483578,2026-08-10
+O2035,"Tulsa, OK",Education,Qualified,0.2,1757445.7875056618,2026-08-30
+O2036,"Kansas City, MO",Commercial,Proposal,0.35,9424850.665598813,2026-04-04
+O2037,"Tulsa, OK",Public Works,Proposal,0.35,11277509.642792523,2026-09-12
+O2038,"Kansas City, MO",Education,Verbal,0.75,8808405.847520307,2026-05-20
+O2039,"Kansas City, MO",Industrial,Proposal,0.35,5434367.294646557,2026-05-12
+O2040,"Kansas City, MO",Education,Best & Final,0.55,10550968.130332509,2026-05-13
+O2041,"Wichita, KS",Healthcare,Award Pending,0.9,6447627.153352568,2026-07-07
+O2042,"Kansas City, MO",Healthcare,Proposal,0.35,9001058.40184686,2026-07-11
+O2043,"Kansas City, MO",Healthcare,Proposal,0.35,9890944.840338597,2026-06-05
+O2044,"Wichita, KS",Public Works,Award Pending,0.9,9054896.124963319,2026-03-18
